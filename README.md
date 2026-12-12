@@ -28,27 +28,27 @@ O projeto é **local-first**: funciona no navegador, sem login, sem instalação
 
 ### Opção 1 — Demonstração online
 
-Depois de publicar o projeto no GitHub Pages, o site fica disponível em:
+Com o GitHub Pages ativado, o site fica disponível em:
 
 ```text
-https://SEU-USUARIO.github.io/TurmaMIX/
+https://franciscojillzap.github.io/TurmaMIX-Projeto-OPENCODE/
 ```
 
-> Substitua `SEU-USUARIO` pelo seu nome de usuário do GitHub. Enquanto a demonstração não estiver publicada, use uma das opções locais abaixo.
+> Se a demonstração ainda não estiver publicada, use uma das opções locais abaixo.
 
 ### Opção 2 — Baixar e abrir direto
 
 1. Clique em **Code → Download ZIP** nesta página do GitHub.
 2. Extraia o arquivo ZIP.
-3. Abra a pasta `TurmaMIX` e dê **duplo clique em `index.html`**.
+3. Abra a pasta extraída e dê **duplo clique em `index.html`**.
 
 O site funciona direto no navegador, inclusive abrindo o arquivo localmente. Não é necessário instalar nada.
 
 ### Opção 3 — Clonar o repositório
 
 ```bash
-git clone https://github.com/SEU-USUARIO/TurmaMIX.git
-cd TurmaMIX
+git clone https://github.com/franciscojillzap/TurmaMIX-Projeto-OPENCODE.git
+cd TurmaMIX-Projeto-OPENCODE
 ```
 
 Depois, abra o arquivo `index.html` no navegador.

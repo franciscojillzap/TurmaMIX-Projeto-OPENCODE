@@ -34,8 +34,6 @@ Com o GitHub Pages ativado, o site fica disponível em:
 https://franciscojillzap.github.io/TurmaMIX-Projeto-OPENCODE/
 ```
 
-> Se a demonstração ainda não estiver publicada, use uma das opções locais abaixo.
-
 ### Opção 2 — Baixar e abrir direto
 
 1. Clique em **Code → Download ZIP** nesta página do GitHub.
